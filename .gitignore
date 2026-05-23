@@ -1,0 +1,13 @@
+# Claude / Agent local configuration
+.claude/
+
+# Node / Next.js (global safety)
+node_modules/
+.next/
+*.tsbuildinfo
+
+# System / OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
